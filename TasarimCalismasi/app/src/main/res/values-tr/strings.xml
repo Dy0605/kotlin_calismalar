@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Pizza Uygulaması</string>
+    <string name="pizza">Etli Peynirli Pizza</string>
+    <string name="peyniryazi">Peynir</string>
+    <string name="sucukyazi">Sucuk</string>
+    <string name="zeytinyazi">Zeytin</string>
+    <string name="biberyazi">Biber</string>
+    <string name="teslimatsure">45 dk</string>
+    <string name="teslimatbaslik">Teslimat</string>
+    <string name="teslimataciklama">Et severler, pizzanızla tanışmaya hazır olun!</string>
+    <string name="fiyat">180 TL</string>
+    <string name="buttonyazi">SEPETE EKLE</string>
+</resources>

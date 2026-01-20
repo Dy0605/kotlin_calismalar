@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Pizza App</string>
+    <string name="pizza">Beef Cheese</string>
+    <string name="peyniryazi">Cheese</string>
+    <string name="sucukyazi">sausage</string>
+    <string name="zeytinyazi">olive</string>
+    <string name="biberyazi">pepper</string>
+    <string name="teslimatsure">45 min</string>
+    <string name="teslimatbaslik">Delivery</string>
+    <string name="teslimataciklama">Meet lover, get ready to meet your pizza !</string>
+    <string name="fiyat">$ 5.98</string>
+    <string name="buttonyazi">ADD TO CART</string>
+
+</resources>
